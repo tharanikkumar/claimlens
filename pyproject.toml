@@ -1,0 +1,22 @@
+[project]
+name = "claimlens"
+version = "0.1.0"
+description = "Evaluation and regression harness for RAG over insurance claims and policy documents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tharanikkumar K" }]
+dependencies = ["chromadb>=0.5", "numpy>=1.26", "scikit-learn>=1.4", "rank-bm25>=0.2.2", "anthropic>=0.40"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+claimlens = "claimlens.__main__:main"
+
+[tool.setuptools]
+packages = ["claimlens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
