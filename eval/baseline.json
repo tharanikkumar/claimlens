@@ -1,0 +1,28 @@
+{
+  "config": {
+    "chunker": "fixed",
+    "contextual": true,
+    "retrieval": "hybrid",
+    "rerank": "lexical",
+    "k": 4,
+    "fetch_k": 20,
+    "embedder": "lsa",
+    "chunk_size": 600
+  },
+  "metrics": {
+    "context_recall": 0.9236,
+    "context_precision": 0.8468,
+    "hit_rate": 0.9355,
+    "mrr": 0.8468,
+    "answer_f1": 0.4181,
+    "faithfulness": 1.0,
+    "context_recall_direct": 0.9873,
+    "n_direct": 32,
+    "context_recall_paraphrased": 0.8556,
+    "n_paraphrased": 30,
+    "chunks": 43,
+    "avg_chunk_chars": 564,
+    "build_s": 0.13,
+    "ms_per_query": 4.3
+  }
+}

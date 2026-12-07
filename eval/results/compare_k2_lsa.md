@@ -1,0 +1,26 @@
+| Chunking | Headers | Retrieval | Re-rank | Recall | Recall (direct) | Recall (paraphrased) | Precision | MRR | Answer F1 | Chunks |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| fixed | yes | hybrid | lexical | 0.891 | 0.987 | 0.789 | 0.839 | 0.839 | 0.430 | 43 |
+| fixed | no | dense | lexical | 0.883 | 0.987 | 0.771 | 0.831 | 0.831 | 0.430 | 43 |
+| fixed | yes | dense | none | 0.883 | 0.987 | 0.771 | 0.831 | 0.831 | 0.429 | 43 |
+| fixed | yes | dense | lexical | 0.883 | 0.987 | 0.771 | 0.831 | 0.831 | 0.430 | 43 |
+| fixed | yes | hybrid | none | 0.883 | 0.987 | 0.771 | 0.831 | 0.831 | 0.429 | 43 |
+| fixed | no | hybrid | lexical | 0.883 | 0.987 | 0.771 | 0.823 | 0.823 | 0.430 | 43 |
+| fixed | no | dense | none | 0.868 | 0.987 | 0.741 | 0.806 | 0.806 | 0.420 | 43 |
+| fixed | no | hybrid | none | 0.852 | 0.956 | 0.741 | 0.798 | 0.798 | 0.421 | 43 |
+| recursive | yes | hybrid | lexical | 0.852 | 0.975 | 0.721 | 0.815 | 0.815 | 0.433 | 64 |
+| recursive | yes | dense | lexical | 0.852 | 0.975 | 0.721 | 0.798 | 0.798 | 0.431 | 64 |
+| recursive | yes | dense | none | 0.849 | 0.969 | 0.721 | 0.798 | 0.798 | 0.443 | 64 |
+| recursive | no | dense | none | 0.849 | 0.969 | 0.721 | 0.790 | 0.790 | 0.440 | 64 |
+| recursive | yes | hybrid | none | 0.836 | 0.943 | 0.721 | 0.806 | 0.806 | 0.433 | 64 |
+| semantic | yes | hybrid | none | 0.836 | 0.975 | 0.688 | 0.806 | 0.806 | 0.428 | 68 |
+| semantic | yes | hybrid | lexical | 0.836 | 0.975 | 0.688 | 0.806 | 0.806 | 0.427 | 68 |
+| recursive | no | dense | lexical | 0.836 | 0.975 | 0.688 | 0.790 | 0.790 | 0.429 | 64 |
+| recursive | no | hybrid | none | 0.836 | 0.943 | 0.721 | 0.790 | 0.790 | 0.429 | 64 |
+| recursive | no | hybrid | lexical | 0.836 | 0.975 | 0.688 | 0.790 | 0.790 | 0.429 | 64 |
+| semantic | yes | dense | none | 0.836 | 0.975 | 0.688 | 0.790 | 0.790 | 0.428 | 68 |
+| semantic | yes | dense | lexical | 0.836 | 0.975 | 0.688 | 0.790 | 0.790 | 0.427 | 68 |
+| semantic | no | hybrid | none | 0.836 | 0.943 | 0.721 | 0.782 | 0.782 | 0.428 | 68 |
+| semantic | no | hybrid | lexical | 0.836 | 0.975 | 0.688 | 0.782 | 0.782 | 0.427 | 68 |
+| semantic | no | dense | none | 0.836 | 0.943 | 0.721 | 0.766 | 0.766 | 0.428 | 68 |
+| semantic | no | dense | lexical | 0.836 | 0.975 | 0.688 | 0.766 | 0.766 | 0.427 | 68 |

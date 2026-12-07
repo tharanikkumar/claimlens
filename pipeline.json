@@ -1,0 +1,10 @@
+{
+  "chunker": "fixed",
+  "contextual": true,
+  "retrieval": "hybrid",
+  "rerank": "lexical",
+  "k": 4,
+  "fetch_k": 20,
+  "embedder": "lsa",
+  "chunk_size": 600
+}

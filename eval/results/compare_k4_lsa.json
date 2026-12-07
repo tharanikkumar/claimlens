@@ -1,0 +1,698 @@
+[
+  {
+    "name": "fixed/plain/dense/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": false,
+      "retrieval": "dense",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9074,
+      "context_precision": 0.8159,
+      "hit_rate": 0.9194,
+      "mrr": 0.8226,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8222,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.11,
+      "ms_per_query": 2.4
+    }
+  },
+  {
+    "name": "fixed/plain/dense/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": false,
+      "retrieval": "dense",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9074,
+      "context_precision": 0.8347,
+      "hit_rate": 0.9194,
+      "mrr": 0.8401,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8222,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.05,
+      "ms_per_query": 3.5
+    }
+  },
+  {
+    "name": "fixed/plain/hybrid/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": false,
+      "retrieval": "hybrid",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9074,
+      "context_precision": 0.8199,
+      "hit_rate": 0.9194,
+      "mrr": 0.8199,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8222,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.04,
+      "ms_per_query": 3.4
+    }
+  },
+  {
+    "name": "fixed/plain/hybrid/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": false,
+      "retrieval": "hybrid",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9074,
+      "context_precision": 0.8306,
+      "hit_rate": 0.9194,
+      "mrr": 0.8306,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8222,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.04,
+      "ms_per_query": 4.1
+    }
+  },
+  {
+    "name": "fixed/ctx/dense/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": true,
+      "retrieval": "dense",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9034,
+      "context_precision": 0.8414,
+      "hit_rate": 0.9194,
+      "mrr": 0.8414,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8139,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.05,
+      "ms_per_query": 2.3
+    }
+  },
+  {
+    "name": "fixed/ctx/dense/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": true,
+      "retrieval": "dense",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9148,
+      "context_precision": 0.8401,
+      "hit_rate": 0.9194,
+      "mrr": 0.8401,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8375,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.05,
+      "ms_per_query": 3.5
+    }
+  },
+  {
+    "name": "fixed/ctx/hybrid/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": true,
+      "retrieval": "hybrid",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9074,
+      "context_precision": 0.8414,
+      "hit_rate": 0.9194,
+      "mrr": 0.8414,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8222,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.04,
+      "ms_per_query": 3.2
+    }
+  },
+  {
+    "name": "fixed/ctx/hybrid/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "fixed",
+      "contextual": true,
+      "retrieval": "hybrid",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9236,
+      "context_precision": 0.8468,
+      "hit_rate": 0.9355,
+      "mrr": 0.8468,
+      "answer_f1": 0.4181,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9873,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8556,
+      "n_paraphrased": 30,
+      "chunks": 43,
+      "avg_chunk_chars": 564,
+      "build_s": 0.05,
+      "ms_per_query": 4.0
+    }
+  },
+  {
+    "name": "recursive/plain/dense/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": false,
+      "retrieval": "dense",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8105,
+      "hit_rate": 0.9032,
+      "mrr": 0.8105,
+      "answer_f1": 0.4395,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.08,
+      "ms_per_query": 2.2
+    }
+  },
+  {
+    "name": "recursive/plain/dense/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": false,
+      "retrieval": "dense",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8145,
+      "hit_rate": 0.9032,
+      "mrr": 0.8145,
+      "answer_f1": 0.4395,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.05,
+      "ms_per_query": 3.2
+    }
+  },
+  {
+    "name": "recursive/plain/hybrid/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": false,
+      "retrieval": "hybrid",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8159,
+      "hit_rate": 0.9032,
+      "mrr": 0.8159,
+      "answer_f1": 0.4395,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.06,
+      "ms_per_query": 3.7
+    }
+  },
+  {
+    "name": "recursive/plain/hybrid/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": false,
+      "retrieval": "hybrid",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8145,
+      "hit_rate": 0.9032,
+      "mrr": 0.8145,
+      "answer_f1": 0.4395,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.07,
+      "ms_per_query": 4.7
+    }
+  },
+  {
+    "name": "recursive/ctx/dense/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": true,
+      "retrieval": "dense",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8172,
+      "hit_rate": 0.9032,
+      "mrr": 0.8172,
+      "answer_f1": 0.4429,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.06,
+      "ms_per_query": 2.2
+    }
+  },
+  {
+    "name": "recursive/ctx/dense/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": true,
+      "retrieval": "dense",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.8955,
+      "context_precision": 0.8118,
+      "hit_rate": 0.8871,
+      "mrr": 0.8118,
+      "answer_f1": 0.4328,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9746,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.06,
+      "ms_per_query": 3.2
+    }
+  },
+  {
+    "name": "recursive/ctx/hybrid/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": true,
+      "retrieval": "hybrid",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8306,
+      "hit_rate": 0.9032,
+      "mrr": 0.8306,
+      "answer_f1": 0.4429,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.07,
+      "ms_per_query": 3.6
+    }
+  },
+  {
+    "name": "recursive/ctx/hybrid/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "recursive",
+      "contextual": true,
+      "retrieval": "hybrid",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.8955,
+      "context_precision": 0.828,
+      "hit_rate": 0.8871,
+      "mrr": 0.828,
+      "answer_f1": 0.4328,
+      "faithfulness": 1.0,
+      "context_recall_direct": 0.9746,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 64,
+      "avg_chunk_chars": 337,
+      "build_s": 0.06,
+      "ms_per_query": 4.2
+    }
+  },
+  {
+    "name": "semantic/plain/dense/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": false,
+      "retrieval": "dense",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.8949,
+      "context_precision": 0.7849,
+      "hit_rate": 0.8871,
+      "mrr": 0.7849,
+      "answer_f1": 0.4384,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.7828,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 2.2
+    }
+  },
+  {
+    "name": "semantic/plain/dense/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": false,
+      "retrieval": "dense",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.7903,
+      "hit_rate": 0.9032,
+      "mrr": 0.7903,
+      "answer_f1": 0.4384,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 3.2
+    }
+  },
+  {
+    "name": "semantic/plain/hybrid/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": false,
+      "retrieval": "hybrid",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8065,
+      "hit_rate": 0.9032,
+      "mrr": 0.8065,
+      "answer_f1": 0.4384,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 3.5
+    }
+  },
+  {
+    "name": "semantic/plain/hybrid/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": false,
+      "retrieval": "hybrid",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8065,
+      "hit_rate": 0.9032,
+      "mrr": 0.8065,
+      "answer_f1": 0.4369,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 4.2
+    }
+  },
+  {
+    "name": "semantic/ctx/dense/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": true,
+      "retrieval": "dense",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8159,
+      "hit_rate": 0.9032,
+      "mrr": 0.8159,
+      "answer_f1": 0.4384,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 2.2
+    }
+  },
+  {
+    "name": "semantic/ctx/dense/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": true,
+      "retrieval": "dense",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8145,
+      "hit_rate": 0.9032,
+      "mrr": 0.8145,
+      "answer_f1": 0.4384,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 3.1
+    }
+  },
+  {
+    "name": "semantic/ctx/hybrid/rerank-none/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": true,
+      "retrieval": "hybrid",
+      "rerank": "none",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.832,
+      "hit_rate": 0.9032,
+      "mrr": 0.832,
+      "answer_f1": 0.4384,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.11,
+      "ms_per_query": 3.6
+    }
+  },
+  {
+    "name": "semantic/ctx/hybrid/rerank-lexical/k4/lsa",
+    "config": {
+      "chunker": "semantic",
+      "contextual": true,
+      "retrieval": "hybrid",
+      "rerank": "lexical",
+      "k": 4,
+      "fetch_k": 20,
+      "embedder": "lsa",
+      "chunk_size": 600
+    },
+    "summary": {
+      "context_recall": 0.9086,
+      "context_precision": 0.8306,
+      "hit_rate": 0.9032,
+      "mrr": 0.8306,
+      "answer_f1": 0.4369,
+      "faithfulness": 1.0,
+      "context_recall_direct": 1.0,
+      "n_direct": 32,
+      "context_recall_paraphrased": 0.8111,
+      "n_paraphrased": 30,
+      "chunks": 68,
+      "avg_chunk_chars": 298,
+      "build_s": 0.1,
+      "ms_per_query": 4.3
+    }
+  }
+]
